@@ -1,0 +1,8 @@
+CSC2626 Assignment 2 - Question 2.2.5
+
+report:
+
+Evaluating Episode 20/20
+---------------------------------------
+Evaluation over 20 episodes(average reward): -21.890, success%: 0.300(6/20)
+---------------------------------------
