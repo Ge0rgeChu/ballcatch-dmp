@@ -1,6 +1,8 @@
 # Catching a ball with dynamic movement primitives
 
-![The simulated UR10 arm holding a cup, mounted on a Ridgeback base](results/ballcatch_preview.png)
+![The simulated UR10 arm swings its cup up to catch the ball](results/ballcatch.gif)
+
+*One of the six successful catches from the evaluation, slowed to 0.4× speed.*
 
 A UR10 arm holding a cup has to catch a thrown ball in a MuJoCo simulation. Rather than learning a policy from scratch, the catching motion is stored as a dynamic movement primitive (DMP) fitted to demonstrated joint trajectories. For each throw, an optimizer in the environment finds the joint configuration where the cup meets the ball, and the primitive generates a smooth motion from the arm's start pose to that goal. A grid search picked 25 basis functions and a stiffness of 15 by how well the primitive reproduces the demonstrations. The fitted primitive caught the ball in 6 of 20 evaluation episodes (30%). A recording of the evaluation is in [`results/ballcatch.mp4`](results/ballcatch.mp4).
 
